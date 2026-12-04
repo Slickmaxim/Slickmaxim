@@ -3,7 +3,7 @@
 
 ### `Python • Cybersecurity • Embedded`
 
-> **18 y.o. student from Ukraine(Curently in French)** • Building things with code & hardware.
+> **19 y.o. student from Ukraine(Curently in French)** • Building things with code & hardware.
 
 [![Python](https://img.shields.io/badge/Python-111111?style=flat-square&logo=python&logoColor=3776AB)](https://www.python.org/)  
 [![C++](https://img.shields.io/badge/C++-111111?style=flat-square&logo=cplusplus&logoColor=00599C)](https://isocpp.org/)  
